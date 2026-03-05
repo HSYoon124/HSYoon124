@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 <div align="center">
   
   <!--Header-->
-![header](https://capsule-render.vercel.app/api?type=venom&height=300&section=header&text=Heeseo&fontSize=60&color=gradient&customColorList=0:7ED957,100:FFF176)
+![header](https://capsule-render.vercel.app/api?type=venom&height=300&section=header&text=Heeseo&fontColor=1C1C1C&fontSize=60&color=gradient&customColorList=0:7ED957,100:FFF176)
 </div>
 
 <div align="center">
