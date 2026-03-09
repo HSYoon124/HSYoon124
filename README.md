@@ -50,7 +50,4 @@ Backend Development
   <a href="https://github.com/HSYoon124">
     <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api?username=HSYoon124&show_icons=true&layout=compact&theme=buefy&count_private=true&hide=stars"/>
   </a>
-  <a href="https://github.com/HSYoon124">
-    <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api/top-langs/?username=HSYoon124&layout=compact&theme=buefy&hide=css,javascript"/>
-  </a>
 </div>
