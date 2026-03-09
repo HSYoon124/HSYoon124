@@ -48,9 +48,9 @@ Backend Development
 
 ### 🌱 Stats
   <a href="https://github.com/HSYoon124">
-    <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api?username=Heeseo&show_icons=true&layout=compact&theme=buefy&count_private=true&hide=stars"/>
+    <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api?username=HSYoon124&show_icons=true&layout=compact&theme=buefy&count_private=true&hide=stars"/>
   </a>
   <a href="https://github.com/HSYoon124">
-    <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api/top-langs/?username=Heeseo&layout=compact&theme=buefy&hide=css,javascript"/>
+    <img height="160" src="https://github-readme-stats-indol-xi-74.vercel.app/api/top-langs/?username=HSYoon124&layout=compact&theme=buefy&hide=css,javascript"/>
   </a>
 </div>
